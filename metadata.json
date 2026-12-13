@@ -1,0 +1,6 @@
+{
+  "name": "Clover & Clay — Cozy Monthly Goals",
+  "description": "A cozy, playful monthly goals and creative studio planner with daily tasks, habit doodles, hobby projects, small business tracking, mood stickers, budget jars, plant hydration, and a lofi Pomodoro timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
